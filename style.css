@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f7f8fc;
+}
+
+.tech-section {
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.subtitle {
+    font-size: 20px;
+    font-weight: 300;
+    color: #666;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.title span {
+    color: #3d4451;
+}
+
+.desc {
+    margin-top: 15px;
+    color: #777;
+    line-height: 1.5;
+}
+
+.cards {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: left;
+    position: relative;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.card .icon {
+    width: 45px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+/* Top border colors */
+.green { border-top: 4px solid #2ecac2; }
+.red   { border-top: 4px solid #ff6b6b; }
+.blue  { border-top: 4px solid #4da3ff; }
+.yellow{ border-top: 4px solid #f7b733; }
+
+
+/* ----------------------- */
+/* 📱 MOBILE RESPONSIVE */
+/* ----------------------- */
+@media (max-width: 768px) {
+    .title {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+
+    .desc {
+        font-size: 14px;
+    }
+
+    .cards {
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .title {
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .desc {
+        font-size: 13px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .card .icon {
+        width: 40px;
+    }
+}
